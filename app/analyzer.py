@@ -1,7 +1,7 @@
 import os
 from groq import Groq
 from dotenv import load_dotenv
-from parser import parse_file
+from app.parser import parse_file
 
 # Charger la clé API depuis .env
 load_dotenv()
@@ -25,14 +25,14 @@ def analyze_logs(filepath):
 Voici des logs système à analyser :
 {logs_text}
 Réponds en français avec :
-1. 📋 RÉSUMÉ : Ce qui s'est passé en 2-3 phrases simples
-2. ⚠️ ALERTES : Les événements dangereux détectés
-3. 🔍 ANALYSE : Explication détaillée (attaques détectées, IPs suspectes...)
-4. ✅ RECOMMANDATIONS : Actions concrètes à faire
+1.  RÉSUMÉ : Ce qui s'est passé en 2-3 phrases simples
+2.  ALERTES : Les événements dangereux détectés
+3.  ANALYSE : Explication détaillée (attaques détectées, IPs suspectes...)
+4.  RECOMMANDATIONS : Actions concrètes à faire
 """
 
     # 4. Appeler le LLM via Groq
-    print("🔄 Analyse en cours avec Groq (Llama 3)...\n")
+    print(" Analyse en cours avec Groq (Llama 3)...\n")
 
     response = client.chat.completions.create(
         model="llama-3.1-8b-instant",  # Modèle gratuit et puissant

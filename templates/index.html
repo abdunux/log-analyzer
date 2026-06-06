@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log Analyzer AI</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+
+        <h1>🔍 Log Analyzer AI</h1>
+        <p class="subtitle">Analyse tes logs système avec l'intelligence artificielle</p>
+
+        <!-- Zone d'upload -->
+        <div class="upload-zone" onclick="document.getElementById('fileInput').click()">
+            <p>📂 Clique ici pour uploader ton fichier de logs</p>
+            <p style="color:#555; font-size:0.8rem; margin-top:8px">.log, .txt acceptés</p>
+            <input type="file" id="fileInput" accept=".log,.txt" onchange="showFilename()">
+            <p id="filename"></p>
+        </div>
+
+        <!-- Bouton analyser -->
+        <div style="text-align:center">
+            <button class="btn" onclick="analyzeLogs()">⚡ ANALYSER</button>
+            <br>
+            <button class="btn-secondary" onclick="loadSample()">Utiliser le fichier d'exemple</button>
+        </div>
+
+        <!-- Loading -->
+        <div id="loading">
+            <p class="blink">🔄 Analyse en cours avec l'IA...</p>
+            <p style="color:#555; font-size:0.8rem; margin-top:8px">Cela peut prendre quelques secondes</p>
+        </div>
+
+        <!-- Résultat -->
+        <div id="result"></div>
+
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>
