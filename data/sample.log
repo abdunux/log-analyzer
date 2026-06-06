@@ -1,0 +1,11 @@
+Jan 15 03:42:15 server sshd[1234]: Failed password for root from 185.220.101.45 port 4444 ssh2
+Jan 15 03:42:16 server sshd[1234]: Failed password for root from 185.220.101.45 port 4444 ssh2
+Jan 15 03:42:17 server sshd[1234]: Failed password for root from 185.220.101.45 port 4444 ssh2
+Jan 15 03:42:18 server sshd[1234]: Accepted password for root from 185.220.101.45 port 4444 ssh2
+Jan 15 09:15:00 server sudo[5678]: john : command not allowed ; TTY=pts/0 ; USER=root ; COMMAND=/bin/bash
+Jan 15 09:20:00 server sshd[9999]: Accepted password for john from 192.168.1.10 port 22 ssh2
+Jan 15 11:00:00 server kernel: UFW BLOCK IN=eth0 OUT= SRC=10.0.0.5 DST=192.168.1.1 PROTO=TCP DPT=22
+Jan 15 11:05:00 server sshd[1111]: Invalid user admin from 203.0.113.99 port 5555
+Jan 15 12:00:00 server CRON[2222]: pam_unix(cron:session): session opened for user root
+
+
